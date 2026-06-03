@@ -434,7 +434,7 @@ ProbandClassifier/
 
 If you use this framework or prototype, please cite both the article and the software:
 
-> Saidin A, Shaukat Z, Hussain R, Ricos MG, Dibbens LM. Redefining the diagnostic intermediate in trio whole-genome sequencing for neurodevelopmental disorders. *Genome Medicine* (submitted).
+> Saidin A, Shaukat Z, Hussain R, Ricos MG, Dibbens LM. Redefining the diagnostic intermediate in trio whole-genome sequencing for neurodevelopmental disorders.
 
 Software citation (via CITATION.cff):
 
