@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and the software itself."
+type: software
+title: "Five-Tier Proband-Level Classification Framework for Trio WGS in NDDs"
+authors:
+  - family-names: "Saidin"
+    given-names: "A."
+  - family-names: "Shaukat"
+    given-names: "Z."
+  - family-names: "Hussain"
+    given-names: "R."
+  - family-names: "Ricos"
+    given-names: "M.G."
+  - family-names: "Dibbens"
+    given-names: "L.M."
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/akzam/ProbandClassifier"
+license: CC-BY-NC-4.0
+version: 0.4.0
+url: "https://github.com/akzam/ProbandClassifier"
+preferred-citation:
+  type: article
+  title: "Redefining the diagnostic intermediate in trio whole-genome sequencing for neurodevelopmental disorders"
+  authors:
+    - family-names: "Saidin"
+      given-names: "A."
+    - family-names: "Shaukat"
+      given-names: "Z."
+    - family-names: "Hussain"
+      given-names: "R."
+    - family-names: "Ricos"
+      given-names: "M.G."
+    - family-names: "Dibbens"
+      given-names: "L.M."
+  journal: "Genome Medicine"
+  year: 2026
+  status: submitted

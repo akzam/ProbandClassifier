@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ProbandClassifier"
+version = "0.4.0"
+description = "Five-Tier Proband-Level Classification Framework for Trio WGS in Neurodevelopmental Disorders"
+readme = "README.md"
+license = {text = "CC BY-NC 4.0"}
+requires-python = ">=3.8"
+authors = [
+    {name = "A. Saidin"},
+    {name = "Z. Shaukat"},
+    {name = "R. Hussain"},
+    {name = "M.G. Ricos"},
+    {name = "L.M. Dibbens", email = "leanne.dibbens@adelaide.edu.au"},
+]
+keywords = [
+    "whole-genome sequencing",
+    "trio analysis",
+    "neurodevelopmental disorders",
+    "variant classification",
+    "ClinGen",
+    "ACMG",
+    "diagnostic framework",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "License :: Other/Proprietary License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/akzam/ProbandClassifier"
+Documentation = "https://github.com/akzam/ProbandClassifier/blob/main/MANUAL.md"
+Repository = "https://github.com/akzam/ProbandClassifier"
+Issues = "https://github.com/akzam/ProbandClassifier/issues"
+
+[project.scripts]
+five-tier-classify = "five_tier_framework_simulated_v0.4:main"
+
+[tool.setuptools]
+py-modules = ["five_tier_framework_simulated_v0.4"]

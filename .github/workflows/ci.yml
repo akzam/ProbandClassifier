@@ -1,0 +1,38 @@
+name: Python CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.9", "3.10", "3.11", "3.12"]
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ matrix.python-version }}
+
+    - name: Run unit tests
+      run: |
+        python five_tier_framework_simulated_v0.4.py --test
+
+    - name: Create simulated data and process
+      run: |
+        python five_tier_framework_simulated_v0.4.py --create-simulated
+        python five_tier_framework_simulated_v0.4.py --input simulated_test_data.tsv --output results_primary.tsv
+        python five_tier_framework_simulated_v0.4.py --input simulated_test_data.tsv --output results_conservative.tsv --conservative
+
+    - name: Check outputs exist
+      run: |
+        test -f results_primary.tsv
+        test -f results_conservative.tsv
+        test -f simulated_test_data.tsv

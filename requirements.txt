@@ -1,0 +1,9 @@
+# Five-Tier Framework — Python Dependencies
+# This project uses only the Python standard library (no external packages required).
+# Python 3.8+ is required.
+# 
+# For development/testing, the following are optional:
+# pytest>=7.0.0
+# mypy>=1.0.0
+# black>=22.0.0
+# flake8>=5.0.0
