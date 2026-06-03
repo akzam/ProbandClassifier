@@ -48,7 +48,7 @@ Repository = "https://github.com/akzam/ProbandClassifier"
 Issues = "https://github.com/akzam/ProbandClassifier/issues"
 
 [project.scripts]
-five-tier-classify = "five_tier_framework_simulated_v0.4:main"
+probandclassify = "probandclassifier:main"
 
 [tool.setuptools]
-py-modules = ["five_tier_framework_simulated_v0.4"]
+py-modules = ["probandclassifier"]

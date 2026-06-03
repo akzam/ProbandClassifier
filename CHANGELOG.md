@@ -24,6 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simulated test data expanded to 27 rows (29 unit tests)
 
 ### Changed
+- Renamed main script from `five_tier_framework_simulated_v0.4.py` to `probandclassifier.py`
 - License changed from MIT to **CC BY-NC 4.0** (non-commercial use only)
 - Phenotype source inference updated for v4 HPO coverage (all probands now have clinician HPO)
 - Conservative mode gap narrowed due to comprehensive clinician HPO coverage

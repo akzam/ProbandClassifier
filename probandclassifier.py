@@ -34,19 +34,19 @@ validation purposes. No real patient data is included.
 
 USAGE:
     # Process TSV file with your own data (primary analysis)
-    python five_tier_framework_simulated.py --input your_data.tsv --output results.tsv
+    python probandclassifier.py --input your_data.tsv --output results.tsv
 
     # Conservative sensitivity analysis (Scenario B)
-    python five_tier_framework_simulated.py --input your_data.tsv --output results_conservative.tsv --conservative
+    python probandclassifier.py --input your_data.tsv --output results_conservative.tsv --conservative
 
     # Run built-in unit tests with simulated data
-    python five_tier_framework_simulated.py --test
+    python probandclassifier.py --test
 
     # Create a template TSV file
-    python five_tier_framework_simulated.py --create-template
+    python probandclassifier.py --create-template
 
     # Single case via command line
-    python five_tier_framework_simulated.py --proband SIM001 --gene SIM1 \
+    python probandclassifier.py --proband SIM001 --gene SIM1 \
         --acmg LP --clingen "Definitive" --phenotype Full --validation Confirmed \
         --inheritance de_novo --phenotype-source Clinical
 

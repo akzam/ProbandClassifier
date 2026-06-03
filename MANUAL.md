@@ -2,7 +2,7 @@
 
 **Version:** 0.4  
 **Last updated:** 2026-05-22  
-**For:** `five_tier_framework_simulated_v0.4.py`  
+**For:** `probandclassifier.py`  
 **Compatible with:** Table S2 v4 RECLASSIFIED, Technical Documentation v4
 
 ---
@@ -866,7 +866,7 @@ OUTPUT: ClinGenValidity for NDD context
 For reproducibility, verify file integrity:
 
 ```bash
-sha256sum five_tier_framework_simulated_v0.4.py
+sha256sum probandclassifier.py
 # Expected: [to be computed upon release]
 ```
 

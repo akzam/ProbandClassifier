@@ -18,7 +18,7 @@ All contributions to this repository are made under the **CC BY-NC 4.0** license
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Run the test suite: `python five_tier_framework_simulated_v0.4.py --test`
+3. Run the test suite: `python probandclassifier.py --test`
 4. Add tests for any new functionality
 5. Ensure all tests pass (29/29)
 6. Submit a pull request with a clear description

@@ -57,7 +57,7 @@ The five-tier framework closes this gap by summarising the strongest clinically 
 | **5** | Unresolved | No interpretable molecular explanation after complete analysis | 7.1% (3/42) |
 
 This repository provides:
-- A **Python prototype** (`five_tier_framework_simulated_v0.4.py`) implementing the rule-based tier-assignment logic
+- A **Python prototype** (`probandclassifier.py`) implementing the rule-based tier-assignment logic
 - **Simulated test data** covering all tier scenarios, edge cases, and v4-specific features
 - **Unit tests** (29 tests) validating correctness against simulated cases
 - **Template TSV files** for formatting your own data
@@ -73,16 +73,16 @@ git clone https://github.com/akzam/ProbandClassifier.git
 cd ProbandClassifier
 
 # Run unit tests (simulated data only)
-python five_tier_framework_simulated_v0.4.py --test
+python probandclassifier.py --test
 
 # Create simulated test data
-python five_tier_framework_simulated_v0.4.py --create-simulated
+python probandclassifier.py --create-simulated
 
 # Process simulated data (primary analysis)
-python five_tier_framework_simulated_v0.4.py --input simulated_test_data.tsv --output results_primary.tsv
+python probandclassifier.py --input simulated_test_data.tsv --output results_primary.tsv
 
 # Conservative sensitivity analysis (Scenario B)
-python five_tier_framework_simulated_v0.4.py --input simulated_test_data.tsv --output results_conservative.tsv --conservative
+python probandclassifier.py --input simulated_test_data.tsv --output results_conservative.tsv --conservative
 ```
 
 ---
@@ -99,8 +99,8 @@ python five_tier_framework_simulated_v0.4.py --input simulated_test_data.tsv --o
 No installation is required. Simply download the script and run it:
 
 ```bash
-wget https://raw.githubusercontent.com/akzam/ProbandClassifier/main/five_tier_framework_simulated_v0.4.py
-chmod +x five_tier_framework_simulated_v0.4.py
+wget https://raw.githubusercontent.com/akzam/ProbandClassifier/main/probandclassifier.py
+chmod +x probandclassifier.py
 ```
 
 Or clone the full repository:
@@ -118,7 +118,7 @@ git clone https://github.com/akzam/ProbandClassifier.git
 The primary analysis uses all available phenotype data (combined clinician-provided and datamined HPO terms) to assign tiers. This corresponds to **Table 2, Panel A** and the **Combined_Tier** column in Table S2.
 
 ```bash
-python five_tier_framework_simulated_v0.4.py \
+python probandclassifier.py \
     --input your_data.tsv \
     --output results_primary.tsv
 ```
@@ -128,7 +128,7 @@ python five_tier_framework_simulated_v0.4.py \
 The conservative analysis applies phenotype-match downgrading rules for cases where HPO terms are derived from literature rather than direct clinical observation. This corresponds to **Table 2, Panel B** and the **Conservative_Tier** column in Table S2.
 
 ```bash
-python five_tier_framework_simulated_v0.4.py \
+python probandclassifier.py \
     --input your_data.tsv \
     --output results_conservative.tsv \
     --conservative
@@ -149,7 +149,7 @@ python five_tier_framework_simulated_v0.4.py \
 For quick one-off tier assignments without creating a TSV file:
 
 ```bash
-python five_tier_framework_simulated_v0.4.py \
+python probandclassifier.py \
     --proband CASE001 \
     --gene SCN1A \
     --acmg LP \
@@ -168,7 +168,7 @@ Add `--conservative` to apply Scenario B downgrading. Add `--excluded` to mark t
 Run the built-in test suite (29 tests covering all tiers, conservative-mode edge cases, NDD-aware ClinGen parsing, extended validation statuses, sub-tier classification, and false-positive filtering):
 
 ```bash
-python five_tier_framework_simulated_v0.4.py --test
+python probandclassifier.py --test
 ```
 
 Expected output: `29 passed, 0 failed`.
@@ -312,7 +312,7 @@ Sub-tier reflects **variant-level confidence** independent of proband-level tier
 
 **To include sub-tier in output:**
 ```bash
-python five_tier_framework_simulated_v0.4.py --input data.tsv --output results.tsv --include-subtier
+python probandclassifier.py --input data.tsv --output results.tsv --include-subtier
 ```
 
 ---
@@ -412,7 +412,7 @@ ProbandClassifier/
 │   └── ISSUE_TEMPLATE/
 │       ├── bug_report.md       # Bug report template
 │       └── feature_request.md  # Feature request template
-├── five_tier_framework_simulated_v0.4.py   # Main script (standard library only)
+├── probandclassifier.py   # Main script (standard library only)
 ├── LICENSE                     # CC BY-NC 4.0 full text
 ├── README.md                   # This file
 ├── MANUAL.md                   # Detailed technical manual
